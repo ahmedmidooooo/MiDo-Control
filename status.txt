@@ -1,2 +1,2 @@
 ACTIVE
-MSG=New Update v5.2 is now available! Contact Eng. MiDo on WhatsApp: 01027934178
+
